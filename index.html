@@ -30,12 +30,17 @@ header{position:sticky;top:0;z-index:40;background:rgba(12,12,14,.82);backdrop-f
 .hero p{max-width:620px;color:var(--mut);font-size:17px}
 .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;color:var(--mut);font-size:14px}
 .meta b{color:var(--txt);font-weight:500}
-.filters{display:flex;gap:10px;flex-wrap:wrap;padding:30px 0 6px;position:sticky;top:66px;background:var(--bg);z-index:30}
+.filters{display:flex;gap:10px;flex-wrap:wrap;padding:30px 0 10px;position:sticky;top:66px;background:var(--bg);z-index:30}
 .filters button{background:var(--panel);border:1px solid var(--line);color:var(--mut);padding:9px 18px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
 .filters button.on,.filters button:hover{color:var(--txt);border-color:var(--gold)}
 .filters button.on{background:var(--gold);color:#120f08;border-color:var(--gold);font-weight:600}
 .filters .count{margin-left:auto;align-self:center;color:var(--mut);font-size:13px}
-.grid{columns:3 320px;column-gap:18px;padding:22px 0 60px}
+section.cat{scroll-margin-top:120px;padding-bottom:18px}
+.cat-h{font-family:Fraunces,serif;font-weight:500;font-size:clamp(23px,3.4vw,33px);margin:34px 0 4px}
+.sub{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:600;margin:26px 0 4px;display:flex;align-items:center;gap:12px}
+.sub em{font-style:normal;color:var(--mut);font-weight:500}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{columns:3 320px;column-gap:18px;padding:14px 0 4px}
 .card{break-inside:avoid;margin-bottom:18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s;position:relative}
 .card:hover{transform:translateY(-4px);border-color:#3a3a42}
 .card:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -53,7 +58,7 @@ figcaption span{color:var(--mut);font-size:13px}
 .lb-inner img,.lb-inner video{max-width:100%;max-height:90vh;border-radius:12px;display:block;margin:0 auto;background:#000}
 .lb-close{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#120f08;border:none;font-size:20px;cursor:pointer;display:grid;place-items:center;font-weight:700}
 .lb-cap{text-align:center;color:var(--mut);margin-top:12px;font-size:14px}
-footer{border-top:1px solid var(--line);padding:60px 0 50px}
+footer{border-top:1px solid var(--line);padding:60px 0 50px;margin-top:30px}
 footer h2{font-family:Fraunces,serif;font-weight:500;font-size:clamp(26px,4vw,40px);margin-bottom:14px}
 footer h2 em{font-style:italic;color:var(--gold)}
 .contacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
@@ -88,144 +93,160 @@ footer h2 em{font-style:italic;color:var(--gold)}
     <button data-f="arch">Architecture</button>
     <span class="count" id="count"></span>
   </div>
-  <div class="grid" id="grid">
-<figure class="card" data-cat="kapda" data-kind="video" data-src="media/gloster-ad.mp4" tabindex="0">
+<section class="cat" data-cat="kapda">
+<h2 class="cat-h">Fashion & Textile</h2>
+<h3 class="sub">Films & Reels <em>5</em></h3>
+<div class="grid">
+<figure class="card" data-kind="video" data-src="media/gloster-ad.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/gloster-ad.jpg" alt="Gloster — Your Game. Your Glory. — brand film"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>Gloster</b><span>Your Game. Your Glory. — brand film</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="video" data-src="media/vdivine-diwali.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/vdivine-diwali.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/vdivine-diwali.jpg" alt="V.Divine Ethnic Wear — Diwali campaign reel"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>V.Divine Ethnic Wear</b><span>Diwali campaign reel</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="video" data-src="media/vdivine-reel1.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/vdivine-reel1.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/vdivine-reel1.jpg" alt="V.Divine Ethnic Wear — Kurta model reel"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>V.Divine Ethnic Wear</b><span>Kurta model reel</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="video" data-src="media/vdivine-reel2.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/vdivine-reel2.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/vdivine-reel2.jpg" alt="V.Divine Ethnic Wear — Festive kurta reel"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>V.Divine Ethnic Wear</b><span>Festive kurta reel</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="video" data-src="media/beauty-reel.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/beauty-reel.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/beauty-reel.jpg" alt="Beauty Girl — Frock model reel"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>Beauty Girl</b><span>Frock model reel</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/gloster-store.jpg" tabindex="0">
+</div>
+<h3 class="sub">Campaign Visuals <em>22</em></h3>
+<div class="grid">
+<figure class="card" data-kind="image" data-src="img/gloster-store.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/gloster-store.jpg" alt="Gloster — Retail store visual"></div>
   <figcaption><b>Gloster</b><span>Retail store visual</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/gloster-beach.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/gloster-beach.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/gloster-beach.jpg" alt="Gloster — Shorts campaign key visual"></div>
   <figcaption><b>Gloster</b><span>Shorts campaign key visual</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/naayra-yellow.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/naayra-yellow.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/naayra-yellow.jpg" alt="Naayra — Parle Plazo campaign"></div>
   <figcaption><b>Naayra</b><span>Parle Plazo campaign</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/naayra-barbie.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/naayra-barbie.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/naayra-barbie.jpg" alt="Naayra — Rahi — girls' top poster"></div>
   <figcaption><b>Naayra</b><span>Rahi — girls' top poster</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/naayra-shine.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/naayra-shine.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/naayra-shine.jpg" alt="Naayra — Rangoli — girls' top poster"></div>
   <figcaption><b>Naayra</b><span>Rangoli — girls' top poster</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/rio-boy.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/rio-boy.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/rio-boy.jpg" alt="RIO — Boys' daily wear shoot"></div>
   <figcaption><b>RIO</b><span>Boys' daily wear shoot</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/rio-boys2.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/rio-boys2.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/rio-boys2.jpg" alt="RIO — Boys' relax wear"></div>
   <figcaption><b>RIO</b><span>Boys' relax wear</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-frock2.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-frock2.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-frock2.jpg" alt="Beauty Girl — Designer frock — palace shoot"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock — palace shoot</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-5031-maroon.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-5031-maroon.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-5031-maroon.jpg" alt="Beauty Girl — Designer frock · 5031 maroon"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 5031 maroon</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-5031-lilac.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-5031-lilac.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-5031-lilac.jpg" alt="Beauty Girl — Designer frock · 5031 lilac"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 5031 lilac</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-1699.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-1699.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-1699.jpg" alt="Beauty Girl — Designer frock · 1699"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 1699</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-1694-peach.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-1694-peach.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-1694-peach.jpg" alt="Beauty Girl — Designer frock · 1694 peach"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 1694 peach</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-1694-black.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-1694-black.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-1694-black.jpg" alt="Beauty Girl — Designer frock · 1694 black"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 1694 black</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-1722-white.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-1722-white.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-1722-white.jpg" alt="Beauty Girl — Designer frock · 1722 white"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 1722 white</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/beauty-1722-mint.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/beauty-1722-mint.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/beauty-1722-mint.jpg" alt="Beauty Girl — Designer frock · 1722 mint"></div>
   <figcaption><b>Beauty Girl</b><span>Designer frock · 1722 mint</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-group.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-group.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-group.jpg" alt="V.Divine — Festive ethnic set"></div>
   <figcaption><b>V.Divine</b><span>Festive ethnic set</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-330.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-330.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-330.jpg" alt="V.Divine — Festive kurta set · As 330"></div>
   <figcaption><b>V.Divine</b><span>Festive kurta set · As 330</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-court.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-court.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-court.jpg" alt="V.Divine — Boys' festive kurta"></div>
   <figcaption><b>V.Divine</b><span>Boys' festive kurta</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-338.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-338.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-338.jpg" alt="V.Divine — Festive kurta set · As 338"></div>
   <figcaption><b>V.Divine</b><span>Festive kurta set · As 338</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-339.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-339.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-339.jpg" alt="V.Divine — Festive kurta set · As 339"></div>
   <figcaption><b>V.Divine</b><span>Festive kurta set · As 339</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-hall.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-hall.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-hall.jpg" alt="V.Divine — Festive group campaign"></div>
   <figcaption><b>V.Divine</b><span>Festive group campaign</span></figcaption>
 </figure>
-<figure class="card" data-cat="kapda" data-kind="image" data-src="img/vdivine-335.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vdivine-335.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vdivine-335.jpg" alt="V.Divine — Festive kurta set · As 335"></div>
   <figcaption><b>V.Divine</b><span>Festive kurta set · As 335</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="video" data-src="media/vm-builders.mp4" tabindex="0">
+</div>
+</section>
+<section class="cat" data-cat="arch">
+<h2 class="cat-h">Architecture</h2>
+<h3 class="sub">Films & Walkthroughs <em>3</em></h3>
+<div class="grid">
+<figure class="card" data-kind="video" data-src="media/vm-builders.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/vm-builders.jpg" alt="V&M Builders — Project walkthrough film"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>V&M Builders</b><span>Project walkthrough film</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="video" data-src="media/3bhk-walkthrough.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/3bhk-walkthrough.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/3bhk-walkthrough.jpg" alt="3BHK Apartment — Interior walkthrough"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>3BHK Apartment</b><span>Interior walkthrough</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="video" data-src="media/house-tour.mp4" tabindex="0">
+<figure class="card" data-kind="video" data-src="media/house-tour.mp4" tabindex="0">
   <div class="thumb"><img loading="lazy" src="media/house-tour.jpg" alt="2BHK Apartment — 3D model fly-through"><span class="play" aria-hidden="true"></span><span class="badge">Film</span></div>
   <figcaption><b>2BHK Apartment</b><span>3D model fly-through</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="image" data-src="img/floorplan.jpg" tabindex="0">
+</div>
+<h3 class="sub">Visualisations <em>4</em></h3>
+<div class="grid">
+<figure class="card" data-kind="image" data-src="img/floorplan.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/floorplan.jpg" alt="Apartment — 3D floor plan render"></div>
   <figcaption><b>Apartment</b><span>3D floor plan render</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="image" data-src="img/second-floor.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/second-floor.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/second-floor.jpg" alt="Residence — Second floor 3D preview"></div>
   <figcaption><b>Residence</b><span>Second floor 3D preview</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="image" data-src="img/vm-interior1.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vm-interior1.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vm-interior1.jpg" alt="V&M Builders — Interior visualisation"></div>
   <figcaption><b>V&M Builders</b><span>Interior visualisation</span></figcaption>
 </figure>
-<figure class="card" data-cat="arch" data-kind="image" data-src="img/vm-interior2.jpg" tabindex="0">
+<figure class="card" data-kind="image" data-src="img/vm-interior2.jpg" tabindex="0">
   <div class="thumb"><img loading="lazy" src="img/vm-interior2.jpg" alt="V&M Builders — Living space render"></div>
   <figcaption><b>V&M Builders</b><span>Living space render</span></figcaption>
 </figure>
-  </div>
+</div>
+</section>
 </div>
 <footer id="contact"><div class="wrap">
   <div class="kick" style="color:var(--gold);letter-spacing:3px;font-size:12.5px;text-transform:uppercase;font-weight:600">Let's talk</div>
@@ -243,9 +264,13 @@ footer h2 em{font-style:italic;color:var(--gold)}
   <div id="lbBody"></div><div class="lb-cap" id="lbCap"></div>
 </div></div>
 <script>
-const grid=document.getElementById('grid'),cards=[...grid.querySelectorAll('.card')],count=document.getElementById('count');
-function applyFilter(f){let n=0;cards.forEach(c=>{const show=f==='all'||c.dataset.cat===f;c.style.display=show?'':'none';if(show)n++;});count.textContent=n+' pieces';}
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');applyFilter(b.dataset.f);}));
+const secs=[...document.querySelectorAll('section.cat')],cards=[...document.querySelectorAll('.card')],count=document.getElementById('count');
+function applyFilter(f){
+  let n=0;
+  secs.forEach(s=>{const show=f==='all'||s.dataset.cat===f;s.style.display=show?'':'none';if(show)n+=s.querySelectorAll('.card').length;});
+  count.textContent=n+' pieces';
+}
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');applyFilter(b.dataset.f);window.scrollTo({top:0,behavior:'instant'});}));
 applyFilter('all');
 const lb=document.getElementById('lb'),body=document.getElementById('lbBody'),cap=document.getElementById('lbCap');
 function open(c){const kind=c.dataset.kind,src=c.dataset.src,b=c.querySelector('figcaption b').textContent,t=c.querySelector('figcaption span').textContent;
